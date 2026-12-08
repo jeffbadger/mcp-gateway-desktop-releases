@@ -8,6 +8,9 @@ computer, to AI apps on this computer or on other devices on your network or VPN
 
 - **Add remote servers** with no sign-in, an API-key header, or OAuth sign-in in your browser, over Streamable HTTP
   or legacy SSE. Test the connection before saving, and turn on read-only mode per server.
+- **Programs on this computer:** add local MCP servers that speak stdio (for example `npx` or `uvx` commands); the
+  gateway starts them and offers their tools too. They run with your account's access, so add only programs you
+  trust.
 - **Catalog:** suggested servers and a search of the official MCP Registry.
 - **One endpoint** for AI apps on this computer, or on other devices over your network or VPN, protected by an
   access token.
@@ -19,7 +22,8 @@ computer, to AI apps on this computer or on other devices on your network or VPN
 ## Privacy
 
 No account, ads or analytics; nothing goes to the developer. Header values, sign-in tokens and the access token are
-kept in the system's secret store (the keyring on Linux; encrypted with Windows' own protection on Windows).
+kept in the system's secret store (the keyring on Linux; encrypted with Windows' own protection on Windows), and so
+are programs' environment values.
 Activity is kept in memory only, without arguments or results. Explore's run history stays on this computer until
 you clear it. Each release attaches that version's privacy policy.
 
