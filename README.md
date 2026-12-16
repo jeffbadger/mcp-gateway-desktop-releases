@@ -16,16 +16,17 @@ computer, to AI apps on this computer or on other devices on your network or VPN
   access token.
 - **Explore** a server: read its tools and their schemas, run a tool from a form and see the result, and look back
   at your latest runs.
-- **Activity** shows each tool call as it happens. The app can stay in the system tray.
-- **Help** in the app explains setup and each feature.
+- **Activity** shows each tool call as it happens, with its inputs, server and any error, and the requests the
+  gateway refused. The app can stay in the system tray, and its tray menu turns the gateway on or off.
+- **Help** in the app explains setup and each feature, with search.
 
 ## Privacy
 
 No account, ads or analytics; nothing goes to the developer. Header values, sign-in tokens and the access token are
 kept in the system's secret store (the keyring on Linux; encrypted with Windows' own protection on Windows), and so
 are programs' environment values.
-Activity is kept in memory only, without arguments or results. Explore's run history stays on this computer until
-you clear it. Each release attaches that version's privacy policy.
+Activity is kept in memory only: each call's inputs, with those values hidden, and its response only while **Keep
+responses in Activity** is on (off by default). Explore's run history stays on this computer until you clear it. Each release attaches that version's privacy policy.
 
 ## Install
 
